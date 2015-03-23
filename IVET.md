@@ -1,14 +1,14 @@
-# About
+# About   
 
-The IVET (Item Value Exchanger Table) is a block that exchanges items for there equal value.
-EX: An iron pickaxe to 3 iron.
+The IVET (Item Value Exchanger Table) is a block that exchanges items for there equal value.   
+EX: An iron pickaxe to 3 iron.   
 
-# Recipes
+# Recipes   
 
-" -> " = becomes
-" <-> " = becomes (vice versa)
+" -> " = becomes   
+" <-> " = becomes (vice versa)   
 
-Cobble <-> Mossy Cobble
-Crafting Table - > ME^Workbench
+Cobble <-> Mossy Cobble   
+Crafting Table - > ME^Workbench   
 
-TO BE FINISHED
+TO BE FINISHED   
