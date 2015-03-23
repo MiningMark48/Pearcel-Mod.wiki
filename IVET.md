@@ -6,9 +6,23 @@ EX: An iron pickaxe to 3 iron.
 # Recipes   
 
 " -> " = becomes   
-" <-> " = becomes (vice versa)   
+" <-> " = becomes and comes from  
 
 Cobble <-> Mossy Cobble   
 Crafting Table - > ME^Workbench   
+Sand <-> Soul Sand    
+Piston -> Redstone (2)
+Piston <-> Sticky Piston   
+Emerald -> Diamond (2)   
+Pearcel -> Apple   
+Gold Ingot -> Iron Ingot (2)   
+Lava Bucket -> Obsidian   
+Written Book -> Book and Quill   
+Book and Quill -> Book (2)   
+Bookshelf -> Book (4)   
+Seeds <-> Pearcel Seeds   
+ME^Block -> Iron Ingot (2)   
+
+
 
 TO BE FINISHED   
