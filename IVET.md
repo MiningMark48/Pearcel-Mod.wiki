@@ -2,7 +2,7 @@
 
 The IVET (Item Value Exchanger Table) is a block that exchanges items for there equal value.   
 EX: An iron pickaxe to 3 iron.   
-:smile: :smile: :smile: :smile: :smile: :smile: :smile:   
+
 
 # Recipes   
 
