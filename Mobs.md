@@ -1,0 +1,8 @@
+### Pearcel Mob    
+The Pearcel Mob looks like a pearcel, it drops a pearcel when killed.   
+
+### Pearcel Cow   
+The Pearcel Cow acts like a normal cow, though retextured to a pearcel, and drops pearcels and leather.    
+
+### Pearcel Squid   
+#NoComment   
