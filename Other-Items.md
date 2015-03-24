@@ -1,7 +1,7 @@
 **TO BE FINISHED**
 
 # Food   
-**Pearcel **- The item in which this mod is centered around.
+**Pearcel** - The item in which this mod is centered around.   
 **Pearcel Juice** - Received from right clicking a Pearcel Cow with a bucket, gives you jump boost when drank.   
 **Angel Dust** - **Highly Toxic**   
 **Watermelooaan** - Named after the Pearcel Mod encouragement expert, is simply a Pearcel Melon of Encouragement   
