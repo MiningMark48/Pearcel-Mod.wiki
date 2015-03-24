@@ -5,7 +5,7 @@
 **Pearcel Juice** - Received from right clicking a Pearcel Cow with a bucket, gives you jump boost when drank.   
 **Angel Dust** - **Highly Toxic**   
 **Watermelooaan** - Named after the Pearcel Mod encouragement expert, is simply a Pearcel Melon of Encouragement   
-**Sugar Cookie** - Chance of getting speed buff when eaten (50%)
+**Sugar Cookie** - Chance of getting speed buff when eaten (50%)   
 **Others** - Like Normal Food    
 
 # Weapons   
