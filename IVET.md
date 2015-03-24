@@ -3,6 +3,7 @@
 The IVET (Item Value Exchanger Table) is a block that exchanges items for there equal value. Somewhat expensive...   
 EX: An iron pickaxe to 3 iron.   
 This block is needed to make ME^Matter from Neutralized ME^Matter.    
+NEI support for recipes is possible in the future....
 
 
 # Recipes   
@@ -27,4 +28,4 @@ ME^Block -> Iron Ingot (2)
 
 
 
-TO BE FINISHED   
+**TO BE FINISHED   **
