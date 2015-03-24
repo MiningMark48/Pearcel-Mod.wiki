@@ -10,7 +10,7 @@ EX: An iron pickaxe to 3 iron.
 " <-> " = becomes and comes from  
 
 Cobble <-> Mossy Cobble   
-Crafting Table :arrow_right: ME^Workbench   
+Crafting Table -> ME^Workbench   
 Sand <-> Soul Sand    
 Piston -> Redstone (2)
 Piston <-> Sticky Piston   
