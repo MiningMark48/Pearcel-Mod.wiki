@@ -9,7 +9,7 @@
 **Others** - Like Normal Food    
 
 # Weapons   
-**Pearcel Bow** - Has only 100 durability, but comes with the infinity enchantment.   
+**Pearcel Bow** - Has only 100 durability, but comes with the infinity enchantment. Can't be enchanted with anything else though.   
 **Pearcel Sword** - While holding the sword, a speed buff is received.   
 **Pearcel Staff** - Equivalent damage of a diamond sword, Speed III buff upon holding, Right Click = Jump Boost, Shift Right click = Jump Boost Down   
 
