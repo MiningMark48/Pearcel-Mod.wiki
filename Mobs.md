@@ -6,3 +6,7 @@ The Pearcel Cow acts like a normal cow, though retextured to a pearcel, and drop
 
 ### Pearcel Squid   
 Nothing to say, this thing is just... just... just weird... **WARNING: Causes extreme laughter!**
+
+##Planned Mobs   
+**Pearson**- Resembles enderman model but with long legs, short arms, and Parcel31u's IG skin    
+**Pearadactyl**-   
