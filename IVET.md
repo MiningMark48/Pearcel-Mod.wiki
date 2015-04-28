@@ -27,5 +27,6 @@ Seeds <-> Pearcel Seeds
 ME^Block -> Iron Ingot (2)   
 
 
+https://github.com/MiningMark48/Pearcel-Mod/blob/master/src/main/java/com/miningmark48/pearcelmod/crafting/IVETCraftingManager.java#L43
 
 **TO BE FINISHED   **
