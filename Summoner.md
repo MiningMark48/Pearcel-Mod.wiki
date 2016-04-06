@@ -13,6 +13,6 @@ Summoning is used as a method in Pearcel Mod for spawning in various mobs or oth
 * Ghast uses Cobblestone     
 * Skeleton uses Oak Wood Planks     
 * Creeper uses TNT     
-Horse uses Hay Bale     
+* Horse uses Hay Bale     
 
 **Note:** Enderdragon and Wither summoning are summoned differently, please watch the how-to video above.
