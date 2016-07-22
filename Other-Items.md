@@ -2,21 +2,21 @@
 
 # Food   
 **Pearcel** - The item in which this mod is centered around.   
-**Pearcel Juice** - Received from right clicking a Pearcel Cow with a bucket, gives you jump boost when drank.   
-**Angel Dust** - **Highly Toxic**   
-**Watermelooaan** - Named after the Pearcel Mod encouragement expert, is simply a Pearcel Melon of Encouragement   
-**Sugar Cookie** - Chance of getting speed buff when eaten (50%)   
+**Pearcel Cookie** - Chance of getting speed buff when eaten (50%)   
 **Others** - Like Normal Food    
 
 # Weapons   
-**Pearcel Bow** - Has only 100 durability, but comes with the infinity enchantment. Can't be enchanted with anything else though.   
+**Pearcel Bow and Arrow** - Bow has infinite durability, but the arrow can receive upgrades.
 **Pearcel Sword** - While holding the sword, a speed buff is received.   
-**Pearcel Staff** - Equivalent damage of a diamond sword, Speed III buff upon holding, Right Click = Jump Boost, Shift Right click = Jump Boost Down   
+**Pearcel Staff** - More damage than a diamond sword, Speed III buff upon holding, Right Click = Jump Boost, Shift Right click = Regeneration II  
+**Dragon Infused Pearcel Staff** - Kills EVERYTHING in one hit.
 
 # Tools   
-**Pearcel Pickaxe** - High durability, properties of iron, while holding you receive a haste effect   
-**Pearcel Shovel** -  High durability, properties of iron, while holding you receive a haste effect   
-**Pearcel Axe** -     High durability, properties of iron, while holding you receive a haste effect    
-**Pearcel Hoe** -     High durability, properties of iron, while holding you receive a haste effect   
-**Pearcel Shears** -  High durability, properties of iron, while holding you receive a haste effect   
+**Pearcel Pickaxe** - High durability, properties of diamond, faster mining speed  
+**Pearcel Shovel** -  High durability, properties of diamond, faster mining speed   
+**Pearcel Axe** -     High durability, properties of diamond, faster mining speed  
+**Pearcel Hoe** -     High durability, properties of diamond, faster mining speed   
+**Pearcel Shears** -  High durability, properties of diamond, faster mining speed    
 **PCP** - (Portable Crafting Pearcel) is a handheld crafting table
+
+**TO BE FINISHED**
