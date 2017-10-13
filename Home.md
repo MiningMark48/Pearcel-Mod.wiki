@@ -1,3 +1,3 @@
-Welcome to the Pearcel-Mod wiki!   
+Welcome to the Pearcel-Mod wiki!
 
-Visit the other pages at the right!
+This is to-be-completed, for now, use the in-game manual.
